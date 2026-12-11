@@ -1,5 +1,5 @@
 // The Funniest One-Line Thing Your Laptop Said Before Dying — make.fun entry.
-// Writes the single approved line (96/120 chars) to /output/entry.txt.
+// Writes the single approved line (96 of 120 chars max) to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
